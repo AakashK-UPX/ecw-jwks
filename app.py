@@ -20,8 +20,7 @@ CLIENT_ID = "uf2cZkTF-ApHsH89m62qHgO5IyaMR9rVVMaA077M4wk"
 JWKS_KID = "650c8b7e-6a2a-44fa-84dd-27221a582b15"
 LAUNCH_URL = "https://aakashk-upx.github.io/ecw-jwks/launch/"
 REDIRECT_URL = "https://aakashk-upx.github.io/ecw-jwks/redirect/"
-Prompt = "Create SOAP Notes"
-#kjasbfujvafuvbajfh
+
 # The scopes requested by your application, as configured in the eCW Developer Portal.
 # CORRECTED: This list has been filtered to include only those supported by eCW sandbox.
 # REQUESTED_SCOPES = (
